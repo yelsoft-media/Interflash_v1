@@ -41,6 +41,6 @@ Abre `index.html` en un navegador. Para trabajar mediante HTTP también puedes u
 
 El formulario abre WhatsApp con los datos capturados; el sitio estático no incluye un servidor de recepción de solicitudes.
 
-## Mantenimiento
+## Créditos
 
-Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
+Desarrollado por [Yelsoft Media Studios](https://github.com/yelsoft-media).
